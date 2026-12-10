@@ -3,7 +3,7 @@
  "package": "pysplashsurf",
  "version": "1.0.0",
  "title": "مكتبة pysplashsurf للغة APL",
- "description": "مكتبة pysplashsurf للغة APL. كلمات عربية للغة APL تلف حزمة pysplashsurf.",
+ "description": "إعادة بناء الأسطح من محاكاة الموائع بأسماء عربية: الشبكات والتبسيط.",
  "entry": "pysplashsurf_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
